@@ -1,6 +1,10 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
 
-html, body, #root { height: 100%; }
+html, body, #root { 
+  font-family: 'Poppins', sans-serif;
+
+}
   .poly {
     width: 120px;
     height: 100px;
@@ -13,16 +17,16 @@ html, body, #root { height: 100%; }
   }
 
 
-  /* .poly-mobile {
-    width: 120px;
-    height: 100px;
+  .poly-mobile {
+    width: 100px;
+    height: 80px;
     clip-path: polygon(30% 0, 70% 0, 100% 100%, 0 100%);
     display: flex;
     align-items: center;
     justify-content: center;
     font-weight: bold;
     border: 1px solid #94a3b8;
-  } */
+  }
 /* :root {
   --background: #ffffff;
   --foreground: #171717;

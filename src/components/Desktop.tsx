@@ -26,7 +26,7 @@ function DesktopQuarter({ list }: { list: ListRoadMapItem[]; }) {
 
     return (
         <div className="flex flex-col items-center  w-[720px] h-[720px] pt-20">
-            <h1 className=" text-xl font-bold px-5">DRX </h1>
+            <h1 className=" text-xl font-bold px-5">Drx</h1>
             <h1 className=" text-xl font-bold px-5">RoadMap</h1>
 
             <select value={year} onChange={(e) => setYear(e.target.value)} className="mt-2 border rounded px-2 py-1">
@@ -39,7 +39,7 @@ function DesktopQuarter({ list }: { list: ListRoadMapItem[]; }) {
                         <div className="poly bg-gray-100 flex items-center justify-center font-bold">
                             {item.id}
                         </div>
-                        <div className={`w-[2px] h-${item.h} bg-gray-500`}></div>
+                        <div className={`w-[2px] h-50 bg-gray-500`}></div>
                         <div className="flex flex-col items-center">
                             <h1 className="font-semibold">{item.title}</h1>
                             <h1 className="text-sm text-center">{item.description}</h1>
