@@ -3,4 +3,8 @@ export type ListRoadMapItem = {
     title: string;
     subtitle: string;
     description: string;
+    quarter: string;
+    x:  string;
+    y: string; 
+    h: string;
 }
